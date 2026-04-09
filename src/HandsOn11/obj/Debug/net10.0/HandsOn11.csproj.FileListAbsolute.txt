@@ -1,0 +1,14 @@
+/Users/alexsamra/Desktop/All/CS/Design/handsOn11/src/HandsOn11/bin/Debug/net10.0/HandsOn11
+/Users/alexsamra/Desktop/All/CS/Design/handsOn11/src/HandsOn11/bin/Debug/net10.0/HandsOn11.deps.json
+/Users/alexsamra/Desktop/All/CS/Design/handsOn11/src/HandsOn11/bin/Debug/net10.0/HandsOn11.runtimeconfig.json
+/Users/alexsamra/Desktop/All/CS/Design/handsOn11/src/HandsOn11/bin/Debug/net10.0/HandsOn11.dll
+/Users/alexsamra/Desktop/All/CS/Design/handsOn11/src/HandsOn11/bin/Debug/net10.0/HandsOn11.pdb
+/Users/alexsamra/Desktop/All/CS/Design/handsOn11/src/HandsOn11/obj/Debug/net10.0/HandsOn11.GeneratedMSBuildEditorConfig.editorconfig
+/Users/alexsamra/Desktop/All/CS/Design/handsOn11/src/HandsOn11/obj/Debug/net10.0/HandsOn11.AssemblyInfoInputs.cache
+/Users/alexsamra/Desktop/All/CS/Design/handsOn11/src/HandsOn11/obj/Debug/net10.0/HandsOn11.AssemblyInfo.cs
+/Users/alexsamra/Desktop/All/CS/Design/handsOn11/src/HandsOn11/obj/Debug/net10.0/HandsOn11.csproj.CoreCompileInputs.cache
+/Users/alexsamra/Desktop/All/CS/Design/handsOn11/src/HandsOn11/obj/Debug/net10.0/HandsOn11.dll
+/Users/alexsamra/Desktop/All/CS/Design/handsOn11/src/HandsOn11/obj/Debug/net10.0/refint/HandsOn11.dll
+/Users/alexsamra/Desktop/All/CS/Design/handsOn11/src/HandsOn11/obj/Debug/net10.0/HandsOn11.pdb
+/Users/alexsamra/Desktop/All/CS/Design/handsOn11/src/HandsOn11/obj/Debug/net10.0/HandsOn11.genruntimeconfig.cache
+/Users/alexsamra/Desktop/All/CS/Design/handsOn11/src/HandsOn11/obj/Debug/net10.0/ref/HandsOn11.dll
